@@ -17,5 +17,8 @@ Cartelle "Generi" di Nuvio tradotte: stesse immagini del pacchetto ImKaptain/nuv
 
 ## Changelog
 
+### titoli-ita — 28 Dicembre 2026
+- **Loghi titolo generi in italiano**: 13 PNG trasparenti in `titoli/` (Azione, Avventura, Animazione, Commedia, Documentario, Dramma, Famiglia, Storia, Mistero, Romantico, Commedia Romantica, Fantascienza, Guerra), stesso stile dei loghi originali inglesi, usati come `titleLogoUrl` delle cartelle Generi.
+
 ### generi-ita — 28 Dicembre 2026
 - **Locandine generi in italiano**: 13 cartelle (Azione, Avventura, Animazione, Commedia, Documentario, Dramma, Famiglia, Storia, Mistero, Romantico, Commedia Romantica, Fantascienza, Guerra) con testo tradotto.
